@@ -1,0 +1,39 @@
+.section-box {
+    background-color: #AAAAAA; 
+    border: 1px solid #000000;
+    margin: 15px 0;
+    padding: 20px;
+    min-height: 1000px;
+}
+
+
+.lorem-text {
+    margin-top: 20px;
+    line-height: 1.6;
+}
+
+/* ****** Mobile Navbar Styles (Visible-xs) ****** */
+
+#navbar-collapse-1.collapse.in .nav.navbar-nav {
+    background-color: #E6E6E6; 
+    border-top: 1px solid #000000; 
+    
+}
+
+
+#navbar-collapse-1 .nav.navbar-nav li a {
+    text-align: center;
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #000000;
+}
+
+
+.divider-menu {
+    border-top: 1px solid #000000;
+    margin: 0 15px; 
+}
+
+h1 {
+    font-weight: bold;
+}
